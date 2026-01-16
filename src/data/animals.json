@@ -1,0 +1,58 @@
+[
+    {
+        "id": "AN-001",
+        "name": "Lion",
+        "summary": "The lion is a large cat of the genus Panthera native to Africa and India.",
+        "category": "Mammal",
+        "habitat": ["Grasslands", "Savannas", "Woodlands"],
+        "dateLabel": "today"
+    },
+    {
+        "id": "AN-002",
+        "name": "Elephant",
+        "summary": "Elephants are the largest existing land animals, known for their intelligence and strong social bonds.",
+        "category": "Mammal",
+        "habitat": ["Savannas", "Forests", "Deserts"],
+        "dateLabel": "yesterday"
+    },
+    {
+        "id": "AN-003",
+        "name": "Penguin",
+        "summary": "Penguins are a group of aquatic, flightless birds living almost exclusively in the Southern Hemisphere.",
+        "category": "Bird",
+        "habitat": ["Antarctic", "Coastal Regions"],
+        "dateLabel": "last week"
+    },
+    {
+        "id": "AN-004",
+        "name": "Kangaroo",
+        "summary": "Kangaroos are marsupials indigenous to Australia, known for their powerful hind legs and large tails.",
+        "category": "Mammal",
+        "habitat": ["Grasslands", "Forests", "Savannas"],
+        "dateLabel": "last month"
+    },
+    {
+        "id": "AN-005",
+        "name": "Giant Panda",
+        "summary": "The giant panda is a bear species native to China, easily recognized by its distinctive black and white coloring.",
+        "category": "Mammal",
+        "habitat": ["Temperate Broadleaf Forests", "Mountainous Regions"],
+        "dateLabel": "last year"
+    },
+    {
+        "id": "AN-006",
+        "name": "Great White Shark",
+        "summary": "The great white shark is a large species of shark found in coastal surface waters in all major oceans.",
+        "category": "Fish",
+        "habitat": ["Coastal Waters", "Open Ocean"],
+        "dateLabel": "last decade"
+    },
+    {
+        "id": "AN-007",
+        "name": "Bald Eagle",
+        "summary": "The bald eagle is a bird of prey found in North America, known for its white head and tail feathers.",
+        "category": "Bird",
+        "habitat": ["Forests", "Near Water Bodies"],
+        "dateLabel": "century ago"
+    }
+]

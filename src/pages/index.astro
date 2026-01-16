@@ -1,0 +1,40 @@
+---
+import Welcome from "../components/Welcome.astro";
+import Layout from "../layouts/Layout.astro";
+
+import { getCollection } from "astro:content";
+
+const animals = await getCollection("animals");
+
+// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
+// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+---
+
+<Layout>
+	<!-- <Welcome /> -->
+	<main>
+		<h1 class="text-center text-7xl font-extrabold">
+			Dev <span class="block">Modals of animals</span>
+		</h1>
+		<!-- <div class="bg-red-500 text-5xl font-bold uppercase p-10">
+			¿Tailwind funciona?
+		</div> -->
+		<section aria-label="Animales recomendados para investigar" class="mt-10">
+			<div class="px-4 mx-auto max-w-screen-xl">
+				<div class="grid gap-10 md:grid-cols-2">
+					{animals.map((animal) => {
+						const {id, name, summary, category, habitat, dateLabel} = animal.data;
+						return (
+							<article class="border-2 border-brand rounded-lg p-3" >
+								<a href=`/animal/${id}`>
+								<h3 class="text-orange-300 font-bold">{name}</h3>
+								<p>{summary}</p>
+								</a>
+							</article>
+						)
+					})}
+				</div>
+			</div>
+		</section>
+	</main>
+</Layout>

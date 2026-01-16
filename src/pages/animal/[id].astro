@@ -1,0 +1,26 @@
+---
+import type { GetStaticPaths } from "astro";
+import { getCollection } from "astro:content";
+import Layout from "../../layouts/Layout.astro";
+
+// {
+//     params: { id: "1" },
+//     props: { title: "El rey de la selva" },
+// },
+
+export async function getStaticPaths() {
+    const animals = await getCollection("animals");
+    return animals.map((animal) => ({
+        params: { id: animal.data.id },
+        props: { animal: animal.data },
+    }));
+}
+
+const { animal } = Astro.props;
+---
+
+<Layout>
+    <main>
+        <h1 class="text-center text-7xl font-extrabold">{animal.name}</h1>
+    </main>
+</Layout>
